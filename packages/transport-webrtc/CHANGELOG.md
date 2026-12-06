@@ -111,6 +111,29 @@
     * @libp2p/websockets bumped from ^8.0.14 to ^8.0.15
     * libp2p bumped from ^1.2.2 to ^1.2.3
 
+## [8.0.0](https://github.com/libp2p/js-libp2p/compare/webrtc-v7.0.6...webrtc-v8.0.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* **webrtc:** the bufferedAmountLowEventTimeout, drainTimeout, closeTimeout and openTimeout data channel options have been removed
+
+### Bug Fixes
+
+* **webrtc:** renew long-lived certificates without timer overflow ([#3695](https://github.com/libp2p/js-libp2p/issues/3695)) ([1114b0e](https://github.com/libp2p/js-libp2p/commit/1114b0ee1b175b6e1c5e3c47c729c2b01160fd13))
+
+
+### Refactors
+
+* **webrtc:** remove unused DataChannelOptions ([#3750](https://github.com/libp2p/js-libp2p/issues/3750)) ([b5a9625](https://github.com/libp2p/js-libp2p/commit/b5a96256e8145318440a7caddf765fcb5b78676f))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @libp2p/noise bumped from ^17.0.10 to ^17.0.11
+
 ## [7.0.6](https://github.com/libp2p/js-libp2p/compare/webrtc-v7.0.5...webrtc-v7.0.6) (2026-12-04)
 
 
